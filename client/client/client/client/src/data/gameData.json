@@ -1,0 +1,23 @@
+{
+  "roles": {
+    "vanguard": { "name": "Vanguard", "hp": 180, "mp": 60, "atk": 24, "def": 18 },
+    "arcanist": { "name": "Arcanist", "hp": 115, "mp": 180, "atk": 32, "def": 9 },
+    "strider": { "name": "Strider", "hp": 135, "mp": 100, "atk": 29, "def": 12 }
+  },
+  "skins": {
+    "weapons": [
+      { "id": "wpn_starter", "name": "Iron Edge", "color": "#94a3b8" },
+      { "id": "wpn_crimson", "name": "Crimson Katana", "color": "#ef4444" }
+    ],
+    "armors": [
+      { "id": "arm_starter", "name": "Traveler Tunic", "color": "#38bdf8" },
+      { "id": "arm_eclipse", "name": "Eclipse Coat", "color": "#7c3aed" }
+    ]
+  },
+  "quests": {
+    "main": [{ "id": "q_main_1", "title": "Gerbang Kota", "target": "Kalahkan Slime Inti", "rewardExp": 150 }],
+    "daily": [{ "id": "q_daily_1", "title": "Patroli Harian", "target": "5 Kill", "rewardExp": 100 }],
+    "weekly": [{ "id": "q_week_1", "title": "Buru Bayangan", "target": "25 Kill", "rewardExp": 600 }],
+    "monthly": [{ "id": "q_month_1", "title": "Legenda Server", "target": "Level 15", "rewardExp": 2500 }]
+  }
+}
